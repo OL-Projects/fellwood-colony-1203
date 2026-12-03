@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Fellwood — a colony of seven</title>
+<style>
+  :root { color-scheme: dark; }
+  html, body { margin:0; padding:0; height:100%; background:#0b0d0c; overflow:hidden; }
+  body { display:grid; place-items:center; font-family: ui-sans-serif, -apple-system, "Helvetica Neue", Arial, sans-serif; }
+  #stage { position:relative; width:1280px; height:720px; transform-origin:center center; }
+  canvas { display:block; width:1280px; height:720px; border-radius:10px; box-shadow:0 40px 120px rgba(0,0,0,.75), 0 0 0 1px rgba(255,255,255,.05); }
+  #hint { position:absolute; left:18px; bottom:12px; color:rgba(238,230,210,.38); font-size:12px; letter-spacing:.14em; text-transform:uppercase; pointer-events:none; }
+  noscript { color:#e8e0cc; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="c" width="1280" height="720"></canvas>
+  <div id="hint">B build · P ledger · 1–5 pick · space pause · click a plot</div>
+</div>
+<script type="module" src="./game.js"></script>
+</body>
+</html>
